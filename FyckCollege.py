@@ -2,7 +2,7 @@ import google.generativeai as genai
 import asyncio
 
 # Configure API key
-genai.configure(api_key="AIzaSyCNxNC4F2bnQ9uwx9FIEGSibeABVmmS6R8")
+genai.configure(api_key="Nigger")
 
 # Function to create an empty questions.txt file
 def makequesfile():
